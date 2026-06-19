@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat Jaume y Papa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+    <h1>Chat Familiar</h1>
+
+    <input
+        type="text"
+        id="nombre"
+        placeholder="Escribe Jaume o Papa">
+
+    <button onclick="entrar()">
+        Entrar
+    </button>
+</div>
+
+<div id="chat" style="display:none;">
+    <h2 id="usuarioActual"></h2>
+
+    <div id="mensajes"></div>
+
+    <div class="barra">
+        <input
+            type="text"
+            id="mensaje"
+            placeholder="Escribe un mensaje">
+
+        <button onclick="enviar()">
+            Enviar
+        </button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
